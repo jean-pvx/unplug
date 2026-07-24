@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unplug</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <span class="wordmark">Unplug</span>
+    </header>
+
+    <div id="section-intro" class="section hidden">
+      <p class="intro">Choose when your digital day ends.</p>
+    </div>
+
+    <div class="section">
+      <label class="label" for="endTime">End time</label>
+      <input type="time" id="endTime" class="time-input">
+      <p id="time-hint" class="time-hint">Changes apply tomorrow.</p>
+    </div>
+
+    <div class="section">
+      <p class="label">Active days</p>
+      <div class="days" id="days" role="group" aria-label="Active days">
+        <button class="day" data-day="1" aria-pressed="false">M</button>
+        <button class="day" data-day="2" aria-pressed="false">T</button>
+        <button class="day" data-day="3" aria-pressed="false">W</button>
+        <button class="day" data-day="4" aria-pressed="false">T</button>
+        <button class="day" data-day="5" aria-pressed="false">F</button>
+        <button class="day" data-day="6" aria-pressed="false">S</button>
+        <button class="day" data-day="0" aria-pressed="false">S</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="toggle-row">
+        <label class="label" for="enabled">Enabled</label>
+        <label class="toggle" aria-label="Enable Unplug">
+          <input type="checkbox" id="enabled">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
